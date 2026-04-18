@@ -1,0 +1,518 @@
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 195, in main
+    load_json()
+    ~~~~~~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\\u0e15\u0e23\u0e27\u0e08\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c.py", line 78, in load_json
+    print(f"\u2705 \u0e42\u0e2b\u0e25\u0e14 Vocab \u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: {len(vocab)} \u0e04\u0e33\u0e44\u0e17\u0e22")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>

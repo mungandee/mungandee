@@ -1,0 +1,407 @@
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "D:\\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e25\u0e30\u0e41\u0e17\u0e19\u0e04\u0e33\replace_engine_monitorexcel.py", line 130, in main
+    print(f"\U0001f680 [STARTED] Monitoring: {TARGET_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>

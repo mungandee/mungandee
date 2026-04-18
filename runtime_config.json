@@ -1,0 +1,8 @@
+{
+  "sync_verbose": false,
+  "strict_vocab_policy": true,
+  "event_debounce_ms": 30,
+  "sheet3_calculate_debounce_ms": 200,
+  "after_save_debounce_ms": 300,
+  "warn_slow_ms": 1200
+}
